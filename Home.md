@@ -1,7 +1,7 @@
 # Welcome to the LisAmp wiki!
 ## Here you can find info about:
 - How to use the bot
-- How does the bot function
+- How is bot made
 - Premade commands
 - How to use this repo to host your own bot
 ## Funds
