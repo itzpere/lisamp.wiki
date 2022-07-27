@@ -12,4 +12,6 @@ On start it is called and checks the command folder for commands, every command 
 ## Music-Logic
 On start creates a new music player then when some function is called it uses that player, and every time command is called it checks for events like when bot plays music it checks what is currently playing<br><br>
 ![musiclogic drawio](https://user-images.githubusercontent.com/107474038/180758433-a431a4dc-bb36-460e-a769-ad58bee941a6.png)
+## DataBase
+*to be added*
 
