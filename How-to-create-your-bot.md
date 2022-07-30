@@ -21,34 +21,31 @@ After that scroll down and **download ssh public** and **private key** for loggi
 After that copy the global ip adress and username then go to your **terminal** or **powershell** and type in this command and change following:<br>
 `ssh -i 'LOCATION_OF_YOUR_PRIVATE_KET_CHANGE_ME' 'USERNAME_CHANGE_ME'@'GLOBAL_IP_CHANGE_ME'`<br>
 *also if you are on linux you need to change permission for private.key to 600 with following command:*<br>`chmod 600 'LOCATION_OF_THE_PRIVATE_KEY_CHANGE_ME'`<br>
-and with this you will gain access to your **VM machine terminal**.
+and with this you will gain access to your **VM machine terminal**.<br> *you can also get access to the VM through orancle clound console*
 ### Setup bot on your machine
 To setup this bot on your machine you will need to run following commands in order: <br>
-`sudo apt-get update && sudo apt-get upgrade -y`
-<br>
-`sudo apt-get install git curl -y`
-<br>
-`curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -`
-<br>
-`sudo apt-get install -y nodejs`
+`sudo apt-get update && sudo apt-get upgrade -y && sudo apt-get install git curl -y && curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - && sudo apt-get install -y nodejs`
 <br>
 `git clone https://github.com/itzpere/lisamp.git`
 <br>
 `cd lisamp`
 <br>
+`npm install`
+<br>
 `sudo npm i pm2 -g`
 <br>
 `nano config.json`
 <br>
-in here you paste in following code and change token for your token, after you are done press ctrl+o <br>
+in here you paste in following code and change token for your token, after you are done press ctrl+x  ->  y  -> enter <br>
 ```json
 {
    "token"   : "YourBotToken"
 }
 ```
+and lastly
 <br>
 `pm2 start index.js`
-<br>
+<br><br>
 And after all that your bot is up and running forever, if you want to update your bot to the newer version of this code type in this commands:<br>
 `pm2 stop index.js`
 <br>
