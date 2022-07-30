@@ -10,3 +10,15 @@ Here you need to **reset token** and **copy it** (**Don't give this token to any
 <img src="https://user-images.githubusercontent.com/107474038/181914431-58003a82-28ef-4060-86be-92c947e97ad7.png" alt="drawing" width="1000"/>
 <img src="https://user-images.githubusercontent.com/107474038/181914435-f81156ef-01a9-4aeb-bcca-15cd4377d02c.png" alt="drawing" width="1000"/>
 
+## How to host your bot
+To host your bot you will need a **server**, i recommend using a **vps** because they are **cheap** and will do the job just fine, you should choose some **vps** with **high internet speed** i tried **[contabo](https://contabo.com/en/)** and it didn't work so well with **200mb/s** and some stutters now and then. Now i am using **free orancle vps** that has **1 gb/s** and i will show you how to **host bot** on that (***you can still follow if you want to do this on any other platform***). 
+### Create orancle account and get you free vps (credit card required just to sign in)
+First you should sign up in **[Orancle cloud](https://www.oracle.com/cloud/sign-in.html)**. After that you should be on a main page, scroll down to the section called **Launch Resources** and go in to **Create a VM instance*
+<img src="https://user-images.githubusercontent.com/107474038/181945037-9b4e38f0-74c7-45b2-a3d7-0ffe84bb7810.png" alt="drawing" width="1000"/>
+Give it a name you want and tweak the settings to your liking but the most important part is that you scroll down to **Image and Shape** and click **edit** in here i will change the **image** to **Ubuntu 20.04** and what you need to do is change shape to **Ampere** select **VM.Standard** and select **1 OCPU** and **1 GB of ram** (**Because server will not need more and if you want to add more first read [how free instances work](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)**)
+<img src="https://user-images.githubusercontent.com/107474038/181953896-c43b9e01-cc95-47f1-afb0-18f2c93a6231.png" alt="drawing" width="1000"/>
+After that scroll down and **download ssh public** and **private key** for logging in your machine after that go to create and wait for it to go online.
+After that copy the global ip adress and username then go to your **terminal** or **powershell** and type in this command and change following:<br>
+`ssh -i 'LOCATION_OF_YOUR_PRIVATE_KET_CHANGE_ME' 'USERNAME_CHANGE_ME'@'GLOBAL_IP_CHANGE_ME'`<br>
+and with this you will gain access to your **VM machine terminal**.
+### Setup bot on your machine
