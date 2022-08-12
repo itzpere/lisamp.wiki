@@ -37,14 +37,9 @@ To setup this bot on your machine you will need to run following commands in ord
 <br>
 `sudo npm i pm2 -g`
 <br>
-`nano config.json`
+`./setup.sh`
 <br>
-in here you paste in following code and change token for your token, after you are done press ctrl+x  ->  y  -> enter <br>
-```json
-{
-   "token"   : "YourBotToken"
-}
-```
+in here you paste in the bot token and type **NO** for advanced setup (if you don't want to change default prefix, musicRole...).
 and lastly
 <br>
 `pm2 start index.js`
@@ -55,6 +50,8 @@ And after all that your bot is up and running forever, if you want to update you
 `git reset --hard HEAD`
 <br>
 `git pull`
+<br>
+`npm install`
 <br>
 `pm2 start index.js`
 <br>
